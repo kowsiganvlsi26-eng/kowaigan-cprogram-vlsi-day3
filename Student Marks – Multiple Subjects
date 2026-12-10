@@ -1,0 +1,34 @@
+#include <stdio.h>
+int main()
+{
+    int s, sub, i, j, marks, total, grand = 0;
+    float avg;
+
+    printf("Number of students: ");
+    scanf("%d", &s);
+
+    printf("Number of subjects: ");
+    scanf("%d", &sub);
+
+    for(i = 1; i <= s; i++)
+    {
+        total = 0;
+        printf("Student %d:\n", i);
+
+        for(j = 1; j <= sub; j++)
+        {
+            scanf("%d", &marks);
+            total = total + marks;
+        }
+
+        avg = (float)total / sub;
+
+        printf("Total = %d\n", total);
+        printf("Average = %.2f\n", avg);
+
+        grand = grand + total;
+    }
+
+    printf("Grand Total = %d", grand);
+    return 0;
+}
